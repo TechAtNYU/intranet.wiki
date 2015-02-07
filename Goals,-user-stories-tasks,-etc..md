@@ -2,6 +2,9 @@
 	1. Save time by automating tedious tasks
 	2. Automate best practices or encourage them through the design (e.g. surfacing relevant resources/tips _in the moment_; setting up good defaults; etc.)
 
+# Tentative User Flow
+![version 1 user flow](https://dl-web.dropbox.com/get/cms.tnyu.org%20user%20flow%20%20-%20New%20Page.png?_subject_uid=160650885&w=AADMgak4RNQQIB-rjT6yaDmp9A8J-afgx6D36FJAm7OA4A)
+
 # Content Tasks
 	- Figuring out which content should be linked to from, or embedded into, which screens in the interface. Designing an IA.
 			- Maybe: 
