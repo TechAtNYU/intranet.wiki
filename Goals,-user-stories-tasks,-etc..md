@@ -3,7 +3,7 @@
 	2. Automate best practices or encourage them through the design (e.g. surfacing relevant resources/tips _in the moment_; setting up good defaults; etc.)
 
 # Tentative User Flow
-![version 1 user flow](https://lh4.googleusercontent.com/DuDmLN4z-JZvtIf3fw0j1PMkgJftsZg2-Bk1jnj9PK1PV0LCrLP2G9YP_u82IWzcIc2l4tRIU7A=w2464-h1034)
+![version 1 user flow](https://cloud.githubusercontent.com/assets/1872977/6207819/6883db4a-b57a-11e4-964c-c22c25a28dcd.png)
 
 # Content Tasks
 	- Figuring out which content should be linked to from, or embedded into, which screens in the interface. Designing an IA.
