@@ -63,7 +63,6 @@
 - Show success metrics
 	- report total number of rsvps, total list of speakers, full event list for nyu budgeting
 - Link to passwords, recurring reminders (e.g. to renew services!), and treasury stuff?? 
-- 
 
 ## BD Tasks
 - Manage Job Board [3rd party software for this?? include for budget?]
