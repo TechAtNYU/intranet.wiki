@@ -59,6 +59,8 @@
 - Taking attendance at an eboard meeting (or taking attendance at an internal event in general). This has very different requirements than taking attendance at external events, because the possible attendees for internal events are drawn from a fixed set of people already in the db (i.e. eboard or freshman circuit members) and because checkin may need to be controlled by the person running the meeting/event, not each individual checking themselves in, in case attendance is used for accountability.
 - Taking notes during an eboard meeting
 - Helping the president run an effective eboad meeting (i.e. a template for the standard meeting format, a way to automatically generate a handout for the meeting, etc); could be integrated with best practices for discussing/amending policy proposals, including auto-generating a ballot for the meeting or making a UI that makes it easy to add and view policy proposal amendments in real time.
+   - Note: for the use cases above, would it be helpful to have a dedicated EboardMeeting model that would be a sub-type of Event?
+
 - Add a person to a team and remove a person from a team. The former translates, in db terms, to creating a teammembership on a team, while the latter translates to "setting the enddate of an existing team membership to the current date".
 - Show success metrics
 	- report total number of rsvps, total list of speakers, full event list for nyu budgeting
