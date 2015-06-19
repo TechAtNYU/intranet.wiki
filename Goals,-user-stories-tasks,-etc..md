@@ -66,6 +66,10 @@
 	- report total number of rsvps, total list of speakers, full event list for nyu budgeting
 - Link to passwords, recurring reminders (e.g. to renew services!), and treasury stuff?? 
 
+- Lots of stuff about recruiting; see who's on the board (and each team) and the size of those teams. For example:
+  - Seeing the current size of the board, so that we can combine that with our feeling of whether we're too big or to small to produce a goal "ideal size" for the board. Or, if we already have an ideal size, seeing the current size so that we can know how many spots are left. Seeing the current size can also help for advanced planning (e.g. roughly how many retreat spots will we need).
+  - Seeing who's on each team, the size of each team, and the graduation dates of each team members, to know, for example: should we be recruiting someone? is there an extra person we could move to another team? who will we need to replace soon? is recruiting for that underway?
+  - Seeing the people we already know who could fill a role (even before they've applied), i.e. any prospects. This'll be modeled in the API [soon](https://github.com/TechAtNYU/api/issues/76).
 ## BD Tasks
 - Manage Job Board [3rd party software for this?? include for budget?]
 - Manage Sponsorships (including seeing how other teams have already interacted with that company)
